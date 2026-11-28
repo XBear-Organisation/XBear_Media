@@ -832,6 +832,7 @@ h2 {
   margin: 0.15rem 0 0;
   color: var(--paper);
   font-size: 0.98rem;
+  overflow-wrap: anywhere;
 }
 
 .contact-details a:hover {
