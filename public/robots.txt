@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xbearmedia.com/sitemap.xml
+Sitemap: https://www.xbearmedia.com/sitemap.xml
