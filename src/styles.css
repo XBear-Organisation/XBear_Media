@@ -753,6 +753,10 @@ h2 {
   aspect-ratio: 9 / 16;
 }
 
+.reel-strip--trio {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .stills {
   display: grid;
   gap: 0.55rem;
@@ -1185,6 +1189,17 @@ h2 {
 
   .reel-strip > button {
     aspect-ratio: 4 / 5;
+  }
+
+  .reel-strip--trio {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.4rem;
+  }
+
+  .reel-strip--trio .vid--portrait {
+    grid-column: auto;
+    width: 100%;
+    order: 0;
   }
 
   .stills {
