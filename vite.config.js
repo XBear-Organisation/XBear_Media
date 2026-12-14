@@ -15,6 +15,12 @@ export default defineConfig({
       input: {
         main: resolve(import.meta.dirname, "index.html"),
         markalar: resolve(import.meta.dirname, "markalar.html"),
+        gizlilik: resolve(import.meta.dirname, "gizlilik.html"),
+        sosyalMedya: resolve(import.meta.dirname, "hizmetler/konya-sosyal-medya-yonetimi.html"),
+        videoProduksiyon: resolve(import.meta.dirname, "hizmetler/konya-reklam-filmi-video-produksiyon.html"),
+        dijitalReklam: resolve(import.meta.dirname, "hizmetler/konya-dijital-reklam-yonetimi.html"),
+        grafikTasarim: resolve(import.meta.dirname, "hizmetler/konya-grafik-tasarim-kurumsal-kimlik.html"),
+        webTasarim: resolve(import.meta.dirname, "hizmetler/konya-web-tasarim.html"),
       },
     },
   },

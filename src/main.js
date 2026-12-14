@@ -1,6 +1,7 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { initGateway } from "./gateway.js";
+import "./site.js";
 
 gsap.registerPlugin(ScrollTrigger);
 
