@@ -20,6 +20,7 @@ export default defineConfig({
         videoProduksiyon: resolve(import.meta.dirname, "hizmetler/konya-reklam-filmi-video-produksiyon.html"),
         dijitalReklam: resolve(import.meta.dirname, "hizmetler/konya-dijital-reklam-yonetimi.html"),
         grafikTasarim: resolve(import.meta.dirname, "hizmetler/konya-grafik-tasarim-kurumsal-kimlik.html"),
+        kafeRestoran: resolve(import.meta.dirname, "hizmetler/konya-kafe-restoran-sosyal-medya.html"),
         webTasarim: resolve(import.meta.dirname, "hizmetler/konya-web-tasarim.html"),
       },
     },
