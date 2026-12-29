@@ -1467,3 +1467,482 @@ h2 {
     transition: none;
   }
 }
+
+/* ---------- WHATSAPP BUTONU ---------- */
+
+.fab-wa {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 45;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.78rem 1.05rem 0.78rem 0.85rem;
+  border-radius: 999px;
+  background: #1fa855;
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  transition:
+    transform 0.3s var(--ease),
+    background 0.3s var(--ease);
+}
+
+.fab-wa svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  flex: none;
+}
+
+.fab-wa:hover,
+.fab-wa:focus-visible {
+  background: #17924a;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 520px) {
+  .fab-wa span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .fab-wa {
+    padding: 0.9rem;
+  }
+}
+
+/* ---------- TEKLİF FORMU ---------- */
+
+.brief {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem 1.2rem;
+  max-width: 46rem;
+  margin-top: 2.4rem;
+}
+
+.brief label {
+  display: grid;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--steel);
+}
+
+.brief .is-wide {
+  grid-column: 1 / -1;
+}
+
+.brief input,
+.brief select,
+.brief textarea {
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: rgba(237, 232, 223, 0.04);
+  color: var(--paper);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.brief select option {
+  background: var(--iris);
+}
+
+.brief textarea {
+  min-height: 6.5rem;
+  resize: vertical;
+}
+
+.brief input:focus-visible,
+.brief select:focus-visible,
+.brief textarea:focus-visible {
+  outline: 2px solid var(--blood);
+  outline-offset: 1px;
+}
+
+.brief-foot {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem 1.4rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.95rem 1.5rem;
+  background: var(--blood);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.3s var(--ease);
+}
+
+.btn:hover,
+.btn:focus-visible {
+  background: #b80500;
+}
+
+.btn--ghost {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--paper);
+}
+
+.btn--ghost:hover,
+.btn--ghost:focus-visible {
+  background: rgba(237, 232, 223, 0.08);
+}
+
+.brief-note {
+  margin: 0;
+  max-width: 26rem;
+  color: var(--steel-dim);
+  font-size: 0.82rem;
+}
+
+.brief-note a {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .brief {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- ÇEREZ ONAYI ---------- */
+
+.consent {
+  position: fixed;
+  left: max(1rem, env(safe-area-inset-left));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 46;
+  max-width: 26rem;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--line);
+  background: rgba(11, 12, 16, 0.96);
+  font-size: 0.88rem;
+  color: var(--paper-dim);
+}
+
+.consent p {
+  margin: 0 0 0.9rem;
+}
+
+.consent a {
+  text-decoration: underline;
+}
+
+.consent-actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.consent-actions button {
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.consent-actions .is-primary {
+  background: var(--paper);
+  color: var(--void);
+}
+
+@media (max-width: 520px) {
+  .consent {
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: 5.2rem;
+    max-width: none;
+  }
+}
+
+/* ---------- HİZMET LİSTESİ BAĞLANTILARI ---------- */
+
+.craft li a {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.craft li a .more {
+  display: inline-block;
+  margin-top: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--steel);
+  transition: color 0.3s var(--ease);
+}
+
+.craft li a:hover h2,
+.craft li a:hover .more,
+.craft li a:focus-visible .more {
+  color: var(--blood);
+}
+
+/* ---------- HİZMET VE YASAL SAYFALAR ---------- */
+
+.page-svc {
+  min-height: 100vh;
+  background: var(--void);
+}
+
+.page-svc .nav {
+  background: rgba(5, 5, 6, 0.82);
+  backdrop-filter: blur(12px);
+}
+
+.svc {
+  position: relative;
+  z-index: 2;
+  width: var(--frame);
+  margin: 0 auto;
+  padding: 8rem 0 5rem;
+}
+
+.svc-hero h1 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2.6rem, 7vw, 5.2rem);
+  line-height: 0.95;
+  margin: 0.6rem 0 1.2rem;
+}
+
+.svc-lede {
+  max-width: 40rem;
+  margin: 0 0 2rem;
+  color: var(--paper-dim);
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.svc-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.svc-block {
+  margin-top: 4.4rem;
+  padding-top: 2.2rem;
+  border-top: 1px solid var(--line);
+}
+
+.svc-block > h2 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(1.9rem, 4vw, 2.9rem);
+  line-height: 1.05;
+  margin: 0.5rem 0 1.4rem;
+}
+
+.svc-block p {
+  max-width: 42rem;
+  color: var(--paper-dim);
+  line-height: 1.7;
+}
+
+.svc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.svc-list li {
+  padding: 1.4rem 1.3rem;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.svc-list h3 {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.svc-list p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.svc-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: step;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.svc-steps li {
+  counter-increment: step;
+  padding-top: 1rem;
+  border-top: 2px solid var(--blood);
+}
+
+.svc-steps li::before {
+  content: counter(step, decimal-leading-zero);
+  display: block;
+  margin-bottom: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  color: var(--steel);
+}
+
+.svc-steps h3 {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.svc-steps p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.svc-work {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.svc-work a {
+  display: inline-block;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.svc-work a:hover {
+  border-color: var(--blood);
+  color: var(--blood);
+}
+
+.faq details {
+  border-bottom: 1px solid var(--line);
+  padding: 1.1rem 0;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-size: 1.05rem;
+  font-weight: 500;
+  list-style: none;
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq summary::after {
+  content: "+";
+  float: right;
+  color: var(--steel);
+}
+
+.faq details[open] summary::after {
+  content: "–";
+}
+
+.faq details p {
+  margin: 0.7rem 0 0;
+}
+
+.svc-others {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.svc-others a {
+  display: block;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--line);
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+}
+
+.svc-others a:hover {
+  border-color: var(--blood);
+}
+
+.legal h2 {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 2.2rem 0 0.6rem;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.legal p {
+  max-width: 44rem;
+  color: var(--paper-dim);
+  line-height: 1.7;
+  margin: 0;
+}
+
+@media (max-width: 860px) {
+  .svc-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .svc {
+    padding-top: 6.4rem;
+  }
+
+  .svc-list,
+  .svc-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contact .contact-lede {
+  margin-top: 1.2rem;
+}
